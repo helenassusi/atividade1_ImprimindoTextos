@@ -1,0 +1,7 @@
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\bin\Debug\atividadeImprimindoTextos.exe.config
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\bin\Debug\atividadeImprimindoTextos.exe
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\bin\Debug\atividadeImprimindoTextos.pdb
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\obj\Debug\atividadeImprimindoTextos.csproj.AssemblyReference.cache
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\obj\Debug\atividadeImprimindoTextos.csproj.CoreCompileInputs.cache
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\obj\Debug\atividadeImprimindoTextos.exe
+C:\Users\2EM\Desktop\C# ATIVIDADES\atividadeImprimindoTextos\obj\Debug\atividadeImprimindoTextos.pdb
